@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block body %}
+<h3>Job #{{ job.id }}</h3>
+<p><strong>Uploaded file:</strong> {{ job.filename }} &nbsp; &nbsp; <strong>Lang:</strong> {{ job.lang }} &nbsp; <strong>GPU:</strong> {{ 'Yes' if job.gpu else 'No' }}</p>
+
+<a class="btn btn-success mb-3" href="{{ url_for('download', job_id=job.id) }}">Download .txt</a>
+
+<div class="card">
+  <div class="card-body">
+    <pre style="white-space: pre-wrap;">{{ text }}</pre>
+  </div>
+</div>
+{% endblock %}

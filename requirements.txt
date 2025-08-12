@@ -1,0 +1,10 @@
+flask
+flask_sqlalchemy
+flask_login
+pillow
+pytesseract
+easyocr
+opencv-python-headless
+numpy
+pdf2image
+werkzeug
