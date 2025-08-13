@@ -10,7 +10,7 @@ from pathlib import Path
 
 UPLOAD_DIR = Config.UPLOAD_FOLDER
 os.makedirs(UPLOAD_DIR, exist_ok=True)
-
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 ALLOWED = Config.ALLOWED_EXT
 
 def allowed_file(filename):
@@ -42,7 +42,7 @@ def deskew_image_cv(path):
 
 def pdf_to_images(pdf_path):
     """Convert PDF pages to image files; returns list of image paths."""
-    pages = convert_from_path(pdf_path)
+    pages = convert_from_path(pdf_path,poppler_path="C:\\Users\\91827\\OneDrive\\Documents\\github repo\\handwritten-text-reader-v2\\bin")
     out = []
     base = str(Path(pdf_path).with_suffix(""))
     for i, page in enumerate(pages, start=1):
@@ -51,8 +51,8 @@ def pdf_to_images(pdf_path):
         out.append(ppath)
     return out
 
-def ocr_with_easyocr(image_path, lang="en", gpu=False, conf_thresh=0.3):
-    reader = easyocr.Reader([lang], gpu=gpu)  # initialize
+def ocr_with_easyocr(image_path, lang="eng", gpu=False, conf_thresh=0.3):
+    reader = easyocr.Reader(['en'], gpu=gpu)  # initialize
     results = reader.readtext(image_path)  # list of (bbox, text, conf)
     texts = []
     confidences = []
@@ -74,7 +74,7 @@ def preprocess_for_tesseract(path):
 def ocr_with_tesseract(image_path, lang="eng"):
     pre = preprocess_for_tesseract(image_path)
     if pre is not None:
-        text = pytesseract.image_to_string(pre, lang=lang)
+        text = pytesseract.image_to_string(pre, lang='eng')
     else:
-        text = pytesseract.image_to_string(Image.open(image_path), lang=lang)
+        text = pytesseract.image_to_string(Image.open(image_path), lang='eng')
     return text

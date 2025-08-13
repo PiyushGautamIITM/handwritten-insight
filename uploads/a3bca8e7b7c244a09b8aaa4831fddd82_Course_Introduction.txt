@@ -1,0 +1,252 @@
+=== EasyOCR ===
+AS2040*: Flight Dynamics
+(Airplane Performance, Static Stability, and Flight Testing)
+Description:
+Introduce students to concepts and problem solving in aircraft performance and
+stability:
+Instructor
+Devaprakash Muniraj
+Room No.129, Aerospace Engineering Building
+Email: deva@smail iitmac.in
+Class Timings
+This is a 12 credit course and is assigned to the E slot: There are 4 lecture hours and one tutorial
+session. The class
+timings are given below:
+Time
+11.00
+11.50
+Tuesday
+15.25
+16.40 (Tutorial)
+Wednesday
+10.00
+10.50
+Thursday
+8.00
+8.50
+Friday
+16.50
+17.40
+Course Contents:
+Forces and moments acting on a vehicle in flight:
+Translational equations of motion of a rigid flight vehicle.
+International standard atmosphere.
+Various types of drags. Drag polar of vehicles from low speeds to hypersonic speeds
+Review of the variation of thrust/power and SFC
+with altitude
+and velocity for various air
+breathing engines
+Performance
+of airplane
+in
+level  flight,  glide, climb, accelerated flight,  turn, take-off and
+landing:
+Flight limitations and envelopes
+Flight-testing:
+Altitude   definitions, Speed   definitions,
+Air  speed,
+altitude
+and  temperature
+measurements, Flight determination of drag
+Basic concepts of trim and stability:
+Aircraft static stability: Neutral and manoeuvre points and their determination in-flight:
+Reference Books:
+1.
+Anderson; J.D:
+'Aircraft Performance and Design;
+McGraw Hill, 1999.
+2.
+Eshelby; M; "Aircraft Performance: Theory and Practice" , Elsevier; 2000.
+Nelson; R:,
+Flight stability and automatic control;"
+McGraw Hill, 2007 .
+4
+McCormick; B.W.,
+Aerodynamics, Aeronautics, and Flight Mechanics;" Wiley; 1995.
+5_
+Robert F Stengel, "Flight Dynamics"_
+Princeton University Press, 2004.
+6_
+Bandu N: Pamadi; "Performance, Stability, Dynamics, and Control of Airplanes" , AIAA, 2004.
+Day
+polar:
+
+=== Tesseract ===
+AS2040*: Flight Dynamics |
+(Airplane Performance, Static Stability, and Flight Testing)
+
+Description: Introduce students to concepts and problem solving in aircraft performance and
+stability.
+
+Instructor
+
+Devaprakash Muniraj
+Room No.129, Aerospace Engineering Building
+Email: deva@smail.iitm.ac.in
+
+Class Timings
+
+This is a 12 credit course and is assigned to the E slot. There are 4 lecture hours and one tutorial
+session. The class timings are given below.
+
+Day Time
+
+Tuesday 11:00 - 11:50
+15:25 - 16:40 (Tutorial)
+
+Wednesday 10:00 - 10:50
+
+Thursday 8:00 - 8:50
+
+Friday 16:50 - 17:40
+
+Course Contents:
+
+Forces and moments acting on a vehicle in flight.
+
+Translational equations of motion of a rigid flight vehicle.
+
+International standard atmosphere.
+
+Various types of drags. Drag polar of vehicles from low speeds to hypersonic speeds.
+
+Review of the variation of thrust/power and SFC with altitude and velocity for various air
+breathing engines.
+
+Performance of airplane in level flight, glide, climb, accelerated flight, turn, take-off and
+landing.
+
+Flight limitations and envelopes.
+
+Flight-testing: Altitude definitions, Speed definitions, Air speed, altitude and temperature
+measurements, Flight determination of drag polar.
+
+Basic concepts of trim and stability.
+Aircraft static stability: Neutral and manoeuvre points and their determination in-flight.
+
+Reference Books:
+
+4. McCormick, B.W., "Aerodynamics, Aeronautics, and Flight Mechanics," Wiley, 1995.
+
+5.
+6.
+
+Robert F. Stengel, “Flight Dynamics”, Princeton University Press, 2004.
+Bandu N. Pamadi, “Performance, Stability, Dynamics, and Control of Airplanes”, AIAA, 2004.
+
+
+
+=== EasyOCR ===
+Course Plan
+Description
+Lectures
+Introduction to performance and stability
+2
+Free-body diagram and EOM in translational flight; flight envelope
+2
+Layers of atmosphere, need for standard atmosphere, and ISA
+2
+Lift at low speeds and high speeds; lift control through LE and TE devices
+2
+Drag polar; Drag at low speeds and high speeds
+2
+Airplane classification based on propulsion system, thrust/power variation
+3
+Steady-level flight; thrust/power required, min drag condition, max and min
+4
+speeds, min power required (graphical & analytical)
+Range and endurance, effect of head winds and tail winds
+2
+Range and endurance of electric-powered airplanes, multi-rotor aircraft
+1
+Accelerated level flight
+1
+Climb performance: rate of climb, climb angle
+2
+Gliding flight:
+angle, sink rate
+2
+Accelerated climb
+2
+Turning flight: level turn, coordinated turn, turn rate, turn radius
+3
+Limits on load factor; V-n diagram; instantaneous turn; sustained turn; turns in
+3
+vertical plane
+Takeoff and landing: Speed definitions, takeoff length, landing performance
+4
+Longitudinal static stability: stick-fixed stability, stability derivates
+3
+Neutral point; longitudinal trim, static margin
+2
+Trim solution, stick-free stability, hinge moment, maneuver stablilty
+2
+Directional static stability and yaw control
+2
+Roll static stability and roll control
+2
+Introduction to flight testing; temperature and pressure measurement
+2
+Airspeed and altitude measurements, thrust and power measurments
+2
+Performance and stability flight testing
+1
+Total
+53
+Assessment Policy
+You will be assessed through your performances in quizzes, assignments, end-semester exam;
+and participation in tutorials. The breakup of marks is as follows:
+Quizzes: 30 points
+Assignments: 20 points
+End-semester exam: 40 points
+Participation and performance in tutorials: 10 points
+glide
+
+=== Tesseract ===
+Course Plan
+
+Description Lectures
+Introduction to performance and stability 2
+Free-body diagram and EOM in translational flight, flignt envelope 2
+Layers of atmosphere, need for standard atmosphere, and ISA 2
+Lift at low speeds and high speeds; lift control through LE and TE devices 2
+Drag polar, Drag at low speeds and high speeds 2
+Airplane classification based on propulsion system, thrust/power variation 3
+Steady-level flight, thrust/power required, min drag condition, max and min 4
+speeds, min power required (graphical & analytical)
+
+Range and endurance, effect of head winds and tail winds 2
+Range and endurance of electric-powered airplanes, multi-rotor aircraft 1
+Accelerated level flight 1
+Climb performance: rate of climb, climb angle 2
+Gliding flight: glide angle, sink rate 2
+Accelerated climb 2
+Turning flight: level turn, coordinated turn, turn rate, turn radius 3
+Limits on load factor, V-n diagram, instantaneous turn, sustained turn, turns in 3
+vertical plane
+
+Takeoff and landing: Speed definitions, takeoff length, landing performance 4
+Longitudinal static stability: stick-fixed stability, stability derivates 3
+Neutral point, longitudinal trim, static margin 2
+Trim solution, stick-free stability, hinge moment, maneuver stablilty 2
+Directional static stability and yaw control 2
+Roll static stability and roll control 2
+Introduction to flight testing, temperature and pressure measurement 2
+Airspeed and altitude measurements, thrust and power measurments 2
+Performance and stability flight testing 1
+Total 53
+
+Assessment Policy
+
+You will be assessed through your performances in quizzes, assignments, end-semester exam,
+and participation in tutorials. The breakup of marks is as follows:
+
+* Quizzes: 30 points
+
++ Assignments: 20 points
+
++ End-semester exam: 40 points
+
++ Participation and performance in tutorials: 10 points
+
+

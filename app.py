@@ -106,8 +106,8 @@ def upload():
     total_conf = 0.0
     conf_count = 0
     for img_path in image_paths:
-        easy_text, avg_conf, _ = ocr_with_easyocr(img_path, lang=lang, gpu=gpu_flag, conf_thresh=conf_thresh)
-        tess_text = ocr_with_tesseract(img_path, lang=lang if len(lang)<=3 else "eng")
+        easy_text, avg_conf, _ = ocr_with_easyocr(img_path, lang='eng', gpu=gpu_flag, conf_thresh=conf_thresh)
+        tess_text = ocr_with_tesseract(img_path, lang='eng')
         comb = f"=== EasyOCR ===\n{easy_text}\n\n=== Tesseract ===\n{tess_text}\n\n"
         combined_texts.append(comb)
         if avg_conf:
@@ -123,7 +123,7 @@ def upload():
     avg_conf_overall = (total_conf / conf_count) if conf_count else 0.0
 
     job = OCRJob(filename=unique, txtfile=Path(txt_path).name, user_id=current_user.id,
-                 lang=lang, gpu=gpu_flag, confidence=avg_conf_overall)
+                 lang='eng', gpu=gpu_flag, confidence=avg_conf_overall)
     db.session.add(job)
     db.session.commit()
 
@@ -166,6 +166,7 @@ def download(job_id):
 if __name__ == "__main__":
     os.makedirs(app.config["UPLOAD_FOLDER"], exist_ok=True)
     # If tesseract binary not in PATH, set here:
-    # import pytesseract
-    # pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    import pytesseract
+    pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    print("Starting OCR app...")
     app.run(debug=True)
